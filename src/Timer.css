@@ -1,0 +1,43 @@
+.btn button{
+    padding: 10px;
+    border-radius: 7px;
+   background-color: rgba(17, 252, 229, 0.549);
+   border: 2px solid rgb(13, 82, 152);
+  
+}
+.btn button:hover{
+    background-color: rgb(18, 144, 144);
+    
+}
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    background-color: rgb(10, 9, 9);
+}
+.btn{
+padding: 20px;
+display: flex;
+gap: 10px;
+color: black;
+
+
+
+}
+.main{
+    
+    height: auto;
+    width: 500px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+background-color: rgb(12, 123, 188);
+border-radius: 50px;
+color: white;
+}
